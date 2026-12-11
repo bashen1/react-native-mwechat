@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2.6.4
+
+- 升级 iOS SDK 至 2.1.0
+- 升级 Android SDK 至 6.8.40
+
 ## 2.6.3
 
 - 调整NativeModules导出
