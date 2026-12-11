@@ -21,11 +21,10 @@ android {
 
 allprojects {
   repositories {
-    maven { url "$projectDir/../../react-native/android" }
+    mavenCentral()
   }
 }
-
 dependencies {
   api 'com.facebook.react:react-native:+'
-  api(name:'wechat-sdk-android-6.8.0', ext:'aar')
+  api 'com.tencent.mm.opensdk:wechat-sdk-android:6.8.40'
 }
