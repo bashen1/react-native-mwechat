@@ -5,7 +5,7 @@
 #import <React/RCTImageLoader.h>
 #import <React/RCTLog.h>
 #import "RCTWeChat.h"
-#import "WXApiObject.h"
+#import <WechatOpenSDK/WXApiObject.h>
 
 // Define error messages
 #define NOT_REGISTERED (@"registerApp required.")
