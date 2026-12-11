@@ -7,8 +7,8 @@
 
 [React Native] bridging library that integrates WeChat SDKs:
 
-- [x] iOS SDK 2.0.4
-- [x] Android SDK 6.8.0
+- [x] iOS SDK 2.1.0
+- [x] Android SDK 6.8.40
 
 ## 前言
 
